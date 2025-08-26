@@ -1,0 +1,10 @@
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/MainUserCrudApplication.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/application/dto/UserDTO.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/application/port/UserServicePort.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/application/service/UserServiceImpl.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/domain/User.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/infrastructure/adapter/UserController.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/infrastructure/adapter/UserEntity.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/infrastructure/adapter/UserRepository.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/infrastructure/config/SecurityConfig.java
+/Users/yearrieta/CascadeProjects/test-user-crud/src/main/java/com/user/crud/infrastructure/config/SwaggerConfig.java

@@ -1,0 +1,3 @@
+com/user/crud/application/service/UserServiceImplTest.class
+com/user/crud/infrastructure/adapter/UserControllerTest.class
+com/user/crud/user/TestUserCrudApplicationTests.class
